@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cookie Consent</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    <h2>Our website</h2>
+    <p>This is a demo page to show the cookie consent banner. Accept, reject or customise your preferences. Your choice is saved in your browser.</p>
+    <p>Scroll down, resize the window or reload the page to see that your choice is remembered.</p>
+  </main>
+
+  <section class="banner" id="banner" hidden>
+    <div class="cookie">🍪</div>
+    <div class="text">
+      <strong>We use cookies</strong>
+      <span>We use cookies to improve your experience and analyse traffic. Read our <a href="#">privacy policy</a>.</span>
+    </div>
+    <div class="actions">
+      <button class="btn" id="custom">Customise</button>
+      <button class="btn" id="reject">Reject</button>
+      <button class="btn primary" id="accept">Accept all</button>
+    </div>
+    <div class="prefs" id="prefs">
+      <div class="opt"><div>Necessary<small>Required for the site to work.</small></div><label class="switch"><input type="checkbox" checked disabled /><span></span></label></div>
+      <div class="opt"><div>Analytics<small>Helps us understand how the site is used.</small></div><label class="switch"><input type="checkbox" id="analytics" /><span></span></label></div>
+      <div class="opt"><div>Marketing<small>Shows relevant offers and ads.</small></div><label class="switch"><input type="checkbox" id="marketing" /><span></span></label></div>
+      <button class="btn primary" id="save">Save preferences</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
